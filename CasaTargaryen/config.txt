@@ -1,0 +1,60 @@
+# Configuração do mod Casa Targaryen (mude e reabra o jogo)
+
+# Desenho novo dos dragões (genes, montador). sim / nao
+visual_dragoes = sim
+
+# Espelha o desenho dos dragões (sim = certo). Se aparecerem voando de costas, troque o valor
+virar_desenho = sim
+
+# Dragões sem cavaleiro ENTRAM no Fosso (somem lá dentro, protegidos) e saem pelo portão. sim / nao (nao = ficam pousados em volta)
+esconder_no_fosso = sim
+
+# Avisar na tela quando um Targaryen morre, com a causa (velhice, fome, combate...). sim / nao
+avisos_mortes = sim
+
+# Tamanho do desenho comparado ao dragão original (1.0 = mesmo tamanho)
+escala = 1.0
+
+# Limite de dragões por reino Targaryen
+max_dragoes_por_reino = 5
+
+# Chance de dois dragões adultos próximos terem um filhote (0 a 1), a cada 25 segundos
+chance_cria = 0.3
+
+# Quanto tempo (segundos) um dragão espera para procriar de novo
+espera_cria_segundos = 180
+
+# Idades (anos do jogo) de cada fase
+idade_jovem = 3
+idade_adulto = 10
+idade_anciao = 60
+
+# Inteligência de guerra para TODOS os reis (concentrar ataque, defender cidades, pedir paz, feridos recuam). sim / nao
+inteligencia = sim
+
+# Mensagens na tela sobre as decisões dos reis: todos / targaryen / nenhum
+avisos_estrategia = targaryen
+
+# Targaryen casam entre si para manter o sangue (e recusam gente de fora se houver Targaryen solteiro). sim / nao
+casamentos = sim
+
+# Chance (0 a 1) de o filho de um Targaryen com alguém de fora herdar o sangue
+chance_sangue_misto = 1.0
+
+# Filhos da família Targaryen: máximo de filhos vivos por Targaryen (0 = sem limite)
+filhos_max = 3
+
+# Anos de espera entre um filho e outro do mesmo Targaryen
+intervalo_filhos_anos = 3
+
+# Chance (0 a 1), por casa a cada minuto do mundo, de um Targaryen ter um filho fora do casamento (nasce um Snow). 0 = nunca
+chance_bastardo = 0.15
+
+# Visual dos dragões: pixel (estilo do WorldBox: pixels grandes, poucas cores, contorno grosso) / detalhado (desenho antigo)
+estilo_desenho = pixel
+
+# Tamanho de cada pixel no estilo pixel (2 = mais detalhe, 4 = mais quadradão)
+tamanho_pixel = 3
+
+# Chance (0 a 1), a cada 2 s, de um Targaryen adulto sem dragão domar um dragão selvagem a até 10 casas. 0 = nunca
+chance_domar = 0.3

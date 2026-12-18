@@ -1,0 +1,12 @@
+C;40
+S;2059;L
+S;3914;L
+S;3915;L
+S;3916;L
+V;2059;2714
+T;2059
+H;2714;2059;Naerys Targaryen;369;-1;nasceu para ele(a);?
+P;2059;Naerys Targaryen;F;-1;-1;2023;Shake;L;282;-1;1;Casa Targaryen;Vermax
+P;3914;Daeron Targaryen;M;2059;2023;0;;L;368;-1;0;Casa Targaryen;
+P;3915;Viserys Targaryen;M;2059;2023;0;;L;368;-1;0;Casa Targaryen;
+P;3916;Lucerys Targaryen;M;2059;2023;0;;L;368;-1;0;Casa Targaryen;

@@ -1,0 +1,6 @@
+P;66;Aerion Targaryen;M;-1;-1;234;Mirtine;L;-10;25;1;Casa Targaryen;Vhagar
+P;264;Baelon Targaryen;M;234;66;337;Frandelle;L;22;52;1;Casa Targaryen;Grey Ghost|Vhagar
+P;98;Maegor Targaryen;M;73;74;1241;Ea;L;9;102;1;Casa Targaryen;Balerion
+P;1912;Gael Targaryen;F;-1;-1;1921;Olinan;L;101;142;1;Casa Targaryen;Tyraxes
+P;1959;Shaera Targaryen;F;1912;1921;1948;Vlemin;L;121;1;0;Casa Targaryen;Vhagar
+P;2004;Aerion Targaryen;M;1912;1921;1975;Detreva;L;124;1;0;Casa Targaryen;Arrax

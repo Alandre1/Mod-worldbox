@@ -1,0 +1,524 @@
+C;1
+S;4770;L
+S;4715;L
+S;4564;L
+S;4490;L
+S;4723;L
+S;2563;L
+S;3213;L
+S;3941;L
+S;436;L
+S;4491;L
+S;492;L
+S;493;L
+S;4464;L
+S;566;L
+S;567;L
+S;570;L
+S;3429;L
+S;589;L
+S;590;L
+S;611;L
+S;4492;L
+S;926;L
+S;1065;L
+S;1066;L
+S;1067;L
+S;1068;L
+S;3985;L
+S;1151;L
+S;2688;L
+S;1211;L
+S;1265;L
+S;1272;L
+S;1273;L
+S;1274;L
+S;1301;L
+S;1302;L
+S;1303;L
+S;1412;L
+S;4026;L
+S;4025;L
+S;1435;L
+S;4024;L
+S;1517;L
+S;1518;L
+S;1530;L
+S;1531;L
+S;1967;L
+S;2136;L
+S;2154;L
+S;2165;L
+S;2166;L
+S;2167;L
+S;2168;L
+S;2264;L
+S;2296;L
+S;2377;L
+S;2456;L
+S;2457;L
+S;2554;L
+S;2555;L
+S;2556;L
+S;2632;L
+S;2689;L
+S;2693;L
+S;2694;L
+S;3257;L
+S;3258;L
+S;3300;L
+S;3399;L
+S;3400;L
+S;3494;L
+S;3541;L
+S;3542;L
+S;3830;L
+S;3919;L
+S;3942;L
+S;3943;L
+V;589;61
+V;567;79
+V;436;99
+V;1151;126
+V;492;98
+T;589
+T;492
+T;567
+T;436
+T;1151
+H;61;68;Rhaenyra Targaryen;151;151;reivindicou;morreu
+H;61;589;Daeron Targaryen;151;-1;reivindicou;?
+H;79;118;Maekar Targaryen;151;151;reivindicou;morreu
+H;79;567;Rhaenyra Targaryen;151;-1;reivindicou;?
+H;98;154;Lucerys Targaryen;151;151;reivindicou;perdeu o dragão
+H;98;492;Jaehaerys Targaryen;151;-1;reivindicou;?
+H;99;436;Viserys Targaryen;151;-1;reivindicou;?
+H;126;491;Maekar Targaryen;151;151;reivindicou;morreu
+H;126;1151;Shaera Targaryen;151;-1;reivindicou;?
+P;15;Valarr Targaryen;M;-1;-1;19;Fela;L;31;136;1;Casa Targaryen;Caraxes
+P;85;Shaera Targaryen;F;19;15;482;Rodubacelor;L;50;128;0;Casa Targaryen;Vermithor
+P;105;Daenerys Targaryen;F;19;15;110;Ysixagonino;L;52;123;0;Casa Targaryen;Seasmoke
+P;136;Aerea Targaryen;F;19;15;207;Migaexo;L;55;129;0;Casa Targaryen;Balerion
+P;83;Rhaenyra Targaryen;F;19;15;1278;Palo;L;51;124;0;Casa Targaryen;Dreamfyre
+P;357;Lucerys Targaryen;M;83;293;1565;Xaena;L;72;148;0;Casa Targaryen;Vermithor
+P;579;Aemond Targaryen;M;136;207;490;Diniaira;L;82;48;0;Casa Targaryen;Balerion
+P;623;Gael Targaryen;F;136;207;633;Amel;L;84;137;0;Casa Targaryen;
+P;933;Elaena Targaryen;F;238;357;936;Bebelal;L;94;48;0;Casa Targaryen;Seasmoke
+P;1161;Aerion Targaryen;M;490;579;1157;Riccelita;L;102;48;0;Casa Targaryen;Grey Ghost
+P;2194;Baela Targaryen;F;1157;1161;2195;Baelon Targaryen;L;126;48;0;Casa Targaryen;
+P;2195;Baelon Targaryen;M;1157;1161;2194;Baela Targaryen;L;126;48;0;Casa Targaryen;
+P;360;Rhaegar Targaryen;M;84;80;1690;Lorbenela;L;73;147;1;Casa Targaryen;Caraxes
+P;3061;Daemon Targaryen;M;1690;360;0;;L;143;48;0;Casa Targaryen;
+P;13;Aerion Targaryen;M;-1;-1;2554;Daenerys Targaryen;L;31;151;1;Casa Targaryen;Sunfyre
+P;68;Rhaenyra Targaryen;F;14;13;2165;Daemon Targaryen;L;49;151;1;Casa Targaryen;Vermax|Meleys|Sunfyre
+P;96;Gael Targaryen;F;14;13;118;Maekar Targaryen;L;51;127;0;Casa Targaryen;Tyraxes
+P;97;Helaena Targaryen;F;14;13;1665;Migor;L;51;138;0;Casa Targaryen;Meleys
+P;118;Maekar Targaryen;M;14;13;1861;Felola;L;55;151;1;Casa Targaryen;Sunfyre|Tyraxes|Vermax
+P;154;Lucerys Targaryen;M;14;13;3790;Befanela;L;58;151;1;Casa Targaryen;Tyraxes|Sunfyre
+P;155;Daemon Targaryen;M;14;13;1151;Shaera Targaryen;L;58;151;0;Casa Targaryen;Meleys
+P;157;Daeron Targaryen;M;14;13;186;Iseena;L;58;151;0;Casa Targaryen;
+P;435;Rhaena Targaryen;F;97;366;436;Viserys Targaryen;L;73;151;0;Casa Targaryen;
+P;436;Viserys Targaryen;M;97;366;2771;Fela;L;73;-1;1;Casa Targaryen;Meleys|Tyraxes|Sunfyre
+P;461;Alysanne Targaryen;F;68;129;491;Maekar Targaryen;L;74;153;1;Casa Targaryen;Meleys|Tyraxes|Sunfyre
+P;491;Maekar Targaryen;M;97;366;3257;Shaera Targaryen;L;75;151;0;Casa Targaryen;Tyraxes|Sunfyre
+P;492;Jaehaerys Targaryen;M;97;366;493;Shaera Targaryen;L;75;-1;0;Casa Targaryen;Vermax|Sunfyre|Tyraxes
+P;493;Shaera Targaryen;F;97;366;492;Jaehaerys Targaryen;L;75;-1;0;Casa Targaryen;Vermax
+P;565;Shaera Targaryen;F;96;118;570;Jaehaerys Targaryen;L;79;151;1;Casa Targaryen;Meleys|Sunfyre
+P;566;Daenerys Targaryen;F;96;118;589;Daeron Targaryen;L;79;-1;1;Casa Targaryen;Sunfyre
+P;567;Rhaenyra Targaryen;F;96;118;590;Lucerys Targaryen;L;79;-1;1;Casa Targaryen;Seasmoke|Sunfyre|Vermax
+P;570;Jaehaerys Targaryen;M;185;155;565;Shaera Targaryen;L;79;-1;1;Casa Targaryen;Vermax
+P;589;Daeron Targaryen;M;68;129;566;Daenerys Targaryen;L;79;-1;1;Casa Targaryen;Tyraxes|Sunfyre
+P;590;Lucerys Targaryen;M;68;129;567;Rhaenyra Targaryen;L;79;-1;1;Casa Targaryen;Vermax|Quicksilver|Seasmoke
+P;610;Rhaena Targaryen;F;186;157;624;Xavim;L;80;151;0;Casa Targaryen;
+P;611;Aegon Targaryen;M;186;157;619;Saera Targaryen;L;80;-1;0;Casa Targaryen;Dreamfyre
+P;619;Saera Targaryen;F;153;154;611;Aegon Targaryen;L;80;151;1;Casa Targaryen;
+P;926;Elaena Targaryen;F;14;13;961;Antameo;L;90;-1;0;Casa Targaryen;Vermax
+P;1039;Baelon Targaryen;M;14;13;1188;Pedena;L;92;151;0;Casa Targaryen;
+P;1065;Daemon Targaryen;M;435;436;1045;Xaperela;L;92;-1;0;Casa Targaryen;Vermax
+P;1066;Maekar Targaryen;M;435;436;1211;Elaena Targaryen;L;92;-1;1;Casa Targaryen;Tyraxes
+P;1067;Maegor Targaryen;M;435;436;1265;Alysanne Targaryen;L;92;-1;0;Casa Targaryen;Vermax
+P;1068;Maekar Targaryen;M;435;436;1272;Gael Targaryen;L;92;-1;0;Casa Targaryen;
+P;1151;Shaera Targaryen;F;461;491;3116;Solgonar;L;94;-1;1;Casa Targaryen;Meleys|Tyraxes|Sunfyre
+P;1211;Elaena Targaryen;F;493;492;1066;Maekar Targaryen;L;96;-1;0;Casa Targaryen;Seasmoke
+P;1265;Alysanne Targaryen;F;565;570;1067;Maegor Targaryen;L;97;-1;1;Casa Targaryen;Vermax|Sunfyre|Dreamfyre
+P;1272;Gael Targaryen;F;566;589;1068;Maekar Targaryen;L;97;-1;1;Casa Targaryen;Dreamfyre|Silverwing|Sunfyre
+P;1273;Aerea Targaryen;F;566;589;1253;Pelmomo;L;97;-1;0;Casa Targaryen;Vhagar|Meleys
+P;1274;Baela Targaryen;F;566;589;1280;Abino;L;97;-1;0;Casa Targaryen;Meleys
+P;1301;Maegor Targaryen;M;567;590;2021;Miela;L;98;-1;1;Casa Targaryen;Syrax|Vermax
+P;1302;Aegon Targaryen;M;567;590;1208;Domla;L;98;-1;0;Casa Targaryen;Quicksilver
+P;1303;Baelon Targaryen;M;567;590;1412;Daenerys Targaryen;L;98;-1;1;Casa Targaryen;Vermithor|Syrax
+P;1412;Daenerys Targaryen;F;566;589;1303;Baelon Targaryen;L;101;-1;0;Casa Targaryen;Meleys
+P;1435;Rhaena Targaryen;F;619;611;1499;Domsola;L;102;-1;0;Casa Targaryen;Vermax
+P;1517;Maekar Targaryen;M;566;589;1518;Baela Targaryen;L;104;-1;1;Casa Targaryen;Sunfyre|Morghul
+P;1518;Baela Targaryen;F;566;589;1517;Maekar Targaryen;L;104;-1;0;Casa Targaryen;
+P;1530;Rhaenyra Targaryen;F;610;624;1607;Fera;L;104;-1;0;Casa Targaryen;
+P;1531;Saera Targaryen;F;610;624;1665;Migor;L;104;-1;0;Casa Targaryen;Dreamfyre
+P;1967;Aemond Targaryen;M;1045;1065;522;Sovidela;L;112;-1;0;Casa Targaryen;Dreamfyre
+P;2136;Aerys Targaryen;M;1211;1066;2154;Vaella Targaryen;L;115;-1;0;Casa Targaryen;Vermax
+P;2154;Vaella Targaryen;F;1188;1039;2136;Aerys Targaryen;L;115;-1;0;Casa Targaryen;
+P;2165;Daemon Targaryen;M;1151;155;68;Rhaenyra Targaryen;L;116;-1;0;Casa Targaryen;Tessarion
+P;2166;Baelon Targaryen;M;1151;155;2296;Gael Targaryen;L;116;-1;0;Casa Targaryen;Vermax
+P;2167;Daemon Targaryen;M;1151;155;2155;Feterela;L;116;-1;0;Casa Targaryen;Tessarion
+P;2168;Maekar Targaryen;M;1151;155;2231;Rodrioona;L;116;-1;0;Casa Targaryen;Moondancer
+P;2264;Baelon Targaryen;M;1274;1280;2377;Baela Targaryen;L;117;-1;0;Casa Targaryen;Dreamfyre|Tessarion
+P;2296;Gael Targaryen;F;926;961;2166;Baelon Targaryen;L;118;-1;0;Casa Targaryen;
+P;2377;Baela Targaryen;F;2021;1301;2264;Baelon Targaryen;L;119;-1;1;Casa Targaryen;Vermax
+P;2456;Aerys Targaryen;M;1265;1067;2376;Xaona;L;121;-1;1;Casa Targaryen;Grey Ghost|Tessarion|Morghul
+P;2457;Aemond Targaryen;M;1265;1067;2631;Loela;L;121;-1;0;Casa Targaryen;
+P;2563;Maegor Targaryen;M;1518;1517;2555;Helaena Targaryen;L;123;-1;0;Casa Targaryen;Sunfyre|Meleys|Tyraxes
+P;2554;Daenerys Targaryen;F;1412;1303;3134;Antema;L;123;-1;0;Casa Targaryen;Dreamfyre
+P;2555;Helaena Targaryen;F;1412;1303;2563;Maegor Targaryen;L;123;-1;1;Casa Targaryen;Moondancer
+P;2556;Aemond Targaryen;M;1412;1303;1988;Elia;L;123;-1;0;Casa Targaryen;Tyraxes
+P;2632;Maekar Targaryen;M;1272;1068;2643;Palasolita;L;124;-1;0;Casa Targaryen;
+P;2688;Daemon Targaryen;M;1530;1607;2689;Daena Targaryen;L;125;-1;0;Casa Targaryen;Meraxes|Balerion|Morghul|Quicksilver
+P;2689;Daena Targaryen;F;1530;1607;2688;Daemon Targaryen;L;125;-1;0;Casa Targaryen;Tessarion
+P;2693;Lucerys Targaryen;M;1435;1499;2911;Bemarena;L;125;-1;0;Casa Targaryen;
+P;2694;Maegor Targaryen;M;1435;1499;946;Valfanira;L;125;-1;0;Casa Targaryen;
+P;3213;Saera Targaryen;F;2154;2136;3258;Rhaegar Targaryen;L;134;-1;0;Casa Targaryen;Vermax|Sunfyre|Meleys
+P;3257;Shaera Targaryen;F;522;1967;491;Maekar Targaryen;L;135;-1;0;Casa Targaryen;
+P;3258;Rhaegar Targaryen;M;522;1967;3213;Saera Targaryen;L;135;-1;0;Casa Targaryen;
+P;3300;Rhaenys Targaryen;F;2296;2166;2165;Daemon Targaryen;L;136;-1;0;Casa Targaryen;
+P;3399;Aegon Targaryen;M;1531;73;3257;Shaera Targaryen;L;137;-1;0;Casa Targaryen;
+P;3400;Rhaenys Targaryen;F;1531;73;3986;Rodrubao;L;137;-1;1;Casa Targaryen;Tessarion
+P;3429;Valarr Targaryen;M;2155;2167;3400;Rhaenys Targaryen;L;137;-1;0;Casa Targaryen;Tyraxes|Balerion|Vermax
+P;3494;Saera Targaryen;F;2377;2264;4724;Maegor Targaryen;L;138;-1;0;Casa Targaryen;
+P;3541;Maegor Targaryen;M;1518;1517;8716;Rodsolla;L;139;-1;0;Casa Targaryen;Shrykos
+P;3542;Naerys Targaryen;F;1518;1517;3541;Maegor Targaryen;L;139;-1;0;Casa Targaryen;Balerion
+P;3830;Aerea Targaryen;F;2554;13;4724;Maegor Targaryen;L;142;-1;1;Casa Targaryen;Moondancer|Balerion
+P;3919;Aemon Targaryen;M;2643;2632;4855;Saera Targaryen;L;143;-1;0;Casa Targaryen;
+P;3941;Aegon Targaryen;M;2555;2563;5140;Alvalia;L;143;-1;1;Casa Targaryen;Meleys|Vermax|Sunfyre
+P;3985;Baelon Targaryen;M;2231;2168;3494;Saera Targaryen;L;144;-1;0;Casa Targaryen;Vermax|Quicksilver
+P;4026;Aerion Targaryen;M;2689;2688;7718;Aerea Targaryen;L;145;-1;1;Casa Targaryen;Seasmoke|Tyraxes|Morghul
+P;4025;Helaena Targaryen;F;2689;2688;3942;Lucerys Targaryen;L;145;-1;0;Casa Targaryen;Dreamfyre
+P;4024;Elaena Targaryen;F;2689;2688;4026;Aerion Targaryen;L;145;-1;0;Casa Targaryen;Silverwing
+P;3942;Lucerys Targaryen;M;2555;2563;4903;Visenya Targaryen;L;143;-1;0;Casa Targaryen;Sunfyre
+P;3943;Daemon Targaryen;M;2555;2563;6443;Bakosa;L;143;-1;0;Casa Targaryen;Caraxes
+P;4453;Rhaenyra Targaryen;F;1273;1253;4454;Jaehaerys Targaryen;L;152;151;0;Casa Targaryen;
+P;4454;Jaehaerys Targaryen;M;1273;1253;4453;Rhaenyra Targaryen;L;152;151;0;Casa Targaryen;
+P;4455;Naerys Targaryen;F;1273;1253;3258;Rhaegar Targaryen;L;152;183;0;Casa Targaryen;
+P;4698;Aerion Targaryen;M;2689;2688;4774;Alysanne Targaryen;L;153;151;0;Casa Targaryen;Vermax
+P;4704;Aerion Targaryen;M;3257;2165;1265;Alysanne Targaryen;L;153;183;0;Casa Targaryen;
+P;4772;Aegon Targaryen;M;2154;2136;3058;Migiadria;L;153;151;0;Casa Targaryen;
+P;4774;Alysanne Targaryen;F;2154;2136;4698;Aerion Targaryen;L;153;151;0;Casa Targaryen;
+P;4786;Visenya Targaryen;F;2631;2457;4772;Aegon Targaryen;L;154;184;0;Casa Targaryen;
+P;4897;Aemon Targaryen;M;2376;2456;3300;Rhaenys Targaryen;L;155;151;0;Casa Targaryen;
+P;4895;Viserys Targaryen;M;2376;2456;4037;Feona;L;155;151;0;Casa Targaryen;
+P;4896;Maekar Targaryen;M;2376;2456;4920;Beaa;L;155;151;0;Casa Targaryen;
+P;4932;Viserys Targaryen;M;3213;3258;4926;Bebelina;L;155;151;0;Casa Targaryen;Dreamfyre
+P;4931;Aemond Targaryen;M;3213;3258;3121;Dawun;L;155;151;0;Casa Targaryen;
+P;5076;Maekar Targaryen;M;3542;2694;5042;Paluia;L;156;151;0;Casa Targaryen;
+P;5093;Aerion Targaryen;M;3400;3399;5045;Pevala;L;157;151;0;Casa Targaryen;
+P;5362;Valarr Targaryen;M;3494;3429;4927;Salia;L;159;151;0;Casa Targaryen;
+P;5433;Maekar Targaryen;M;3563;3541;5537;Ricgonola;L;160;151;0;Casa Targaryen;
+P;5695;Maegor Targaryen;M;3955;3943;5403;Antobenina;L;163;151;0;Casa Targaryen;
+P;5697;Alysanne Targaryen;F;3955;3943;1065;Daemon Targaryen;L;163;151;0;Casa Targaryen;
+P;5694;Rhaegar Targaryen;M;3955;3943;5301;Alividisa;L;163;151;0;Casa Targaryen;
+P;6617;Rhaena Targaryen;F;4774;4698;0;;L;172;151;0;Casa Targaryen;
+P;6618;Naerys Targaryen;F;4774;4698;0;;L;172;176;0;Casa Targaryen;
+P;6619;Viserys Targaryen;M;4774;4698;0;;L;172;151;0;Casa Targaryen;
+P;6696;Baela Targaryen;F;4920;4896;0;;L;173;151;0;Casa Targaryen;
+P;6792;Viserys Targaryen;M;3300;4897;0;;L;174;151;0;Casa Targaryen;
+P;6810;Daeron Targaryen;M;4453;4454;0;;L;174;151;0;Casa Targaryen;
+P;6969;Aemon Targaryen;M;5042;5076;0;;L;176;151;0;Casa Targaryen;
+P;7322;Rhaegar Targaryen;M;2377;2264;7323;Rhaena Targaryen;L;180;151;0;Targaryen (Pretos);
+P;7357;Gael Targaryen;F;4455;3258;0;;L;180;151;0;Casa Targaryen;
+P;7356;Aerea Targaryen;F;4455;3258;0;;L;180;151;0;Casa Targaryen;
+P;7355;Daeron Targaryen;M;4455;3258;0;;L;180;151;0;Casa Targaryen;
+P;7444;Daemon Targaryen;M;5537;5433;0;;L;181;151;0;Casa Targaryen;
+P;7443;Aegon Targaryen;M;5537;5433;0;;L;181;151;0;Casa Targaryen;
+P;7798;Aerea Targaryen;F;3257;2165;0;;L;184;151;0;Casa Targaryen;
+P;7849;Viserys Targaryen;M;5226;3919;0;;L;185;151;0;Casa Targaryen;
+P;4442;Rhaenys Targaryen;F;2631;2457;1301;Maegor Targaryen;L;152;151;0;Casa Targaryen;
+P;4444;Rhaena Targaryen;F;1531;1665;4633;Aegon Targaryen;L;152;151;0;Casa Targaryen;
+P;4445;Daemon Targaryen;M;1531;1665;4557;Daenerys Targaryen;L;152;151;0;Casa Targaryen;
+P;4544;Alysanne Targaryen;F;1988;2556;0;;L;152;151;0;Casa Targaryen;
+P;4558;Rhaenys Targaryen;F;2689;2688;4632;Jaehaerys Targaryen;L;152;151;0;Casa Targaryen;
+P;4557;Daenerys Targaryen;F;2689;2688;4445;Daemon Targaryen;L;152;151;0;Casa Targaryen;
+P;4634;Shaera Targaryen;F;2154;2136;0;;L;153;151;0;Casa Targaryen;
+P;4632;Jaehaerys Targaryen;M;2154;2136;4558;Rhaenys Targaryen;L;153;151;0;Casa Targaryen;
+P;4633;Aegon Targaryen;M;2154;2136;4444;Rhaena Targaryen;L;153;151;0;Casa Targaryen;
+P;4812;Lucerys Targaryen;M;2155;2167;0;;L;154;151;0;Casa Targaryen;
+P;4907;Aerys Targaryen;M;3400;3399;0;;L;156;151;0;Casa Targaryen;
+P;4912;Shaera Targaryen;F;3494;3429;0;;L;156;151;0;Casa Targaryen;
+P;4911;Saera Targaryen;F;3494;3429;0;;L;156;151;0;Casa Targaryen;
+P;4939;Daeron Targaryen;M;1273;1253;0;;L;156;151;0;Casa Targaryen;
+P;4938;Saera Targaryen;F;1273;1253;0;;L;156;151;0;Casa Targaryen;
+P;5879;Rhaegar Targaryen;M;3605;3943;0;;L;166;151;0;Casa Targaryen;
+P;5878;Aenys Targaryen;M;3605;3943;0;;L;166;151;0;Casa Targaryen;
+P;5884;Elaena Targaryen;F;4020;4026;0;;L;166;151;0;Casa Targaryen;
+P;4466;Baelon Targaryen;M;1273;1253;4545;Rhaena Targaryen;L;152;151;0;Targaryen (Verdes);Arrax
+P;4467;Daeron Targaryen;M;1273;1253;6162;Solivalela;L;152;151;0;Targaryen (Pretos);
+P;4496;Rhaegar Targaryen;M;1988;2556;3494;Saera Targaryen;L;152;184;0;Targaryen (Pretos);
+P;4545;Rhaena Targaryen;F;1861;118;4466;Baelon Targaryen;L;152;151;1;Targaryen (Verdes);Dreamfyre
+P;5042;Gael Targaryen;F;3257;491;5729;Valarr Targaryen;L;157;151;0;Targaryen (Pretos);
+P;5041;Aemon Targaryen;M;3257;491;5065;Alysanne Targaryen;L;157;151;0;Targaryen (Pretos);
+P;5065;Alysanne Targaryen;F;3542;2165;5041;Aemon Targaryen;L;157;151;0;Targaryen (Pretos);Meleys
+P;5302;Aemon Targaryen;M;3544;3541;1265;Alysanne Targaryen;L;159;185;0;Targaryen (Pretos);
+P;5457;Aerion Targaryen;M;2377;2264;3830;Aerea Targaryen;L;161;187;1;Targaryen (Verdes);Sunfyre|Moondancer
+P;5458;Aegon Targaryen;M;2377;2264;7162;Rodrricia;L;161;151;0;Targaryen (Pretos);
+P;5517;Lucerys Targaryen;M;2231;2168;5598;Alysanne Targaryen;L;161;151;0;Targaryen (Pretos);
+P;5552;Valarr Targaryen;M;2554;3134;5609;Alysanne Targaryen;L;161;151;0;Targaryen (Pretos);Moondancer
+P;5598;Alysanne Targaryen;F;3773;3943;5517;Lucerys Targaryen;L;162;151;0;Targaryen (Pretos);
+P;5609;Alysanne Targaryen;F;2631;2457;5552;Valarr Targaryen;L;162;151;0;Targaryen (Pretos);
+P;5730;Rhaegar Targaryen;M;4024;4026;4604;Clevidena;L;163;185;0;Targaryen (Pretos);Sunfyre
+P;5732;Viserys Targaryen;M;4024;4026;0;;L;163;177;0;Targaryen (Pretos);
+P;5729;Valarr Targaryen;M;4024;4026;5042;Gael Targaryen;L;163;151;0;Targaryen (Pretos);
+P;5810;Viserys Targaryen;M;3830;492;5670;Rodtera;L;164;151;0;Targaryen (Pretos);
+P;5809;Maegor Targaryen;M;3830;492;4495;Gargonena;L;164;151;0;Targaryen (Pretos);
+P;6459;Valarr Targaryen;M;2376;2456;0;;L;171;151;0;Targaryen (Pretos);
+P;6513;Daenerys Targaryen;F;4545;4466;0;;L;171;151;0;Targaryen (Verdes);Vermax
+P;6626;Rhaegar Targaryen;M;4337;1967;0;;L;172;151;0;Targaryen (Pretos);
+P;6627;Naerys Targaryen;F;4337;1967;0;;L;172;151;0;Targaryen (Pretos);
+P;6721;Maekar Targaryen;M;4545;4466;0;;L;173;151;0;Targaryen (Verdes);Syrax
+P;6967;Aerion Targaryen;M;3494;4496;0;;L;177;151;0;Targaryen (Pretos);
+P;6968;Daenerys Targaryen;F;3494;4496;0;;L;177;151;0;Targaryen (Pretos);
+P;7400;Viserys Targaryen;M;5598;5517;6905;Daenerys Targaryen;L;183;219;0;Casa Targaryen;
+P;7401;Daena Targaryen;F;5598;5517;6285;Aemond Targaryen;L;183;241;0;Casa Targaryen;
+P;7544;Vaella Targaryen;F;5609;5552;0;;L;184;151;0;Targaryen (Pretos);
+P;4542;Rhaegar Targaryen;M;1988;2556;0;;L;152;151;0;Casa Targaryen;
+P;4758;Aegon Targaryen;M;3213;3258;0;;L;154;151;0;Casa Targaryen;
+P;4822;Daeron Targaryen;M;2631;2457;4802;Helaena Targaryen;L;154;151;0;Targaryen (Pretos);Quicksilver
+P;4888;Vaella Targaryen;F;2154;2136;0;;L;155;151;0;Casa Targaryen;
+P;4977;Baelon Targaryen;M;2155;2167;4038;Aena;L;156;179;0;Targaryen (Pretos);
+P;4989;Naerys Targaryen;F;2376;2456;0;;L;156;151;0;Casa Targaryen;
+P;4986;Valarr Targaryen;M;2376;2456;0;;L;156;151;0;Casa Targaryen;
+P;4988;Rhaegar Targaryen;M;2376;2456;0;;L;156;151;0;Casa Targaryen;
+P;4987;Vaella Targaryen;F;2376;2456;0;;L;156;151;0;Casa Targaryen;
+P;5007;Vaella Targaryen;F;3494;589;0;;L;156;151;0;Casa Targaryen;
+P;5287;Daena Targaryen;F;3607;3541;0;;L;160;151;0;Casa Targaryen;
+P;5504;Vaella Targaryen;F;3830;2165;0;;L;161;151;0;Casa Targaryen;
+P;5603;Saera Targaryen;F;565;570;0;;L;162;151;0;Casa Targaryen;
+P;4405;Alysanne Targaryen;F;2554;3134;3919;Aemon Targaryen;L;152;198;0;Targaryen (Pretos);Vermithor
+P;4434;Shaera Targaryen;F;1988;2556;4581;Malmomo;L;152;216;0;Targaryen (Verdes);
+P;4537;Shaera Targaryen;F;1861;118;4404;Rodo;L;152;221;0;Targaryen (Pretos);
+P;4546;Aerion Targaryen;M;2689;2688;3351;Ysbenina;L;152;151;0;Targaryen (Pretos);
+P;4547;Visenya Targaryen;F;2689;2688;4546;Aerion Targaryen;L;152;221;0;Targaryen (Pretos);
+P;4802;Helaena Targaryen;F;3300;2165;4822;Daeron Targaryen;L;154;151;0;Targaryen (Pretos);
+P;4801;Alysanne Targaryen;F;3300;2165;4821;Maegor Targaryen;L;154;151;0;Targaryen (Pretos);
+P;4821;Maegor Targaryen;M;3257;3399;4801;Alysanne Targaryen;L;154;151;0;Targaryen (Pretos);Quicksilver
+P;4872;Rhaenys Targaryen;F;2154;2136;4186;Dimo;L;155;151;0;Targaryen (Pretos);
+P;4879;Rhaegar Targaryen;M;3213;3258;4872;Rhaenys Targaryen;L;155;190;0;Targaryen (Pretos);
+P;4881;Aegon Targaryen;M;3213;3258;4536;Benoterina;L;155;151;0;Targaryen (Pretos);
+P;4880;Daeron Targaryen;M;3213;3258;4507;Juia;L;155;151;0;Targaryen (Pretos);
+P;4972;Daemon Targaryen;M;1531;1665;7320;Rhaenys Targaryen;L;156;151;0;Targaryen (Pretos);Meleys
+P;5337;Aenys Targaryen;M;2155;2167;6603;Visenya Targaryen;L;160;151;0;Targaryen (Pretos);Syrax
+P;5335;Aerion Targaryen;M;2155;2167;5587;Rhaenyra Targaryen;L;160;151;0;Targaryen (Pretos);Tyraxes
+P;5378;Viserys Targaryen;M;3542;2694;4975;Felbelina;L;161;151;0;Targaryen (Pretos);
+P;5587;Rhaenyra Targaryen;F;4025;3985;5335;Aerion Targaryen;L;163;151;0;Targaryen (Pretos);
+P;5605;Daemon Targaryen;M;3957;3942;6149;Rhaenys Targaryen;L;163;151;0;Targaryen (Pretos);Sunfyre
+P;5783;Vaella Targaryen;F;4024;3941;7672;Aemon Targaryen;L;165;205;0;Targaryen (Pretos);Arrax
+P;6149;Rhaenys Targaryen;F;3607;3943;5605;Daemon Targaryen;L;169;151;0;Targaryen (Pretos);
+P;6148;Rhaena Targaryen;F;3607;3943;8217;Ysumabeno;L;169;151;0;Portol;
+P;6166;Alysanne Targaryen;F;3494;4026;6569;Ferar;L;170;151;0;Targaryen (Pretos);Vhagar
+P;6165;Visenya Targaryen;F;3494;4026;8320;Aerion Targaryen;L;170;151;0;Targaryen (Pretos);
+P;6304;Daemon Targaryen;M;4405;3919;6148;Rhaena Targaryen;L;171;224;0;Targaryen (Pretos);
+P;6530;Rhaenys Targaryen;F;4547;4546;6529;Aerys Targaryen;L;173;151;0;Targaryen (Pretos);Arrax
+P;6529;Aerys Targaryen;M;4547;4546;6530;Rhaenys Targaryen;L;173;151;0;Targaryen (Pretos);Sunfyre
+P;6604;Gael Targaryen;F;4872;4879;9095;Feixo;L;174;151;0;Targaryen (Pretos);Moondancer
+P;6603;Visenya Targaryen;F;4872;4879;5337;Aenys Targaryen;L;174;151;0;Targaryen (Pretos);Tyraxes
+P;6602;Aerys Targaryen;M;4872;4879;6604;Gael Targaryen;L;174;224;0;Targaryen (Pretos);Grey Ghost
+P;6832;Aemond Targaryen;M;4802;4822;6733;Garicela;L;176;151;0;Targaryen (Pretos);Vermithor
+P;6899;Saera Targaryen;F;4434;4581;7154;Aegon Targaryen;L;177;151;0;Targaryen (Pretos);Grey Ghost
+P;7154;Daena Targaryen;F;4536;4881;7017;Migimarel;L;181;216;0;Casa Targaryen;
+P;7266;Daeron Targaryen;M;5587;5335;7268;Visenya Targaryen;L;181;224;0;Targaryen (Pretos);
+P;7267;Naerys Targaryen;F;5587;5335;7574;Daemon Targaryen;L;181;151;0;Targaryen (Pretos);
+P;7268;Visenya Targaryen;F;5587;5335;7266;Daeron Targaryen;L;181;151;0;Targaryen (Pretos);
+P;7320;Rhaenys Targaryen;F;4537;4404;4972;Daemon Targaryen;L;182;151;0;Targaryen (Pretos);
+P;7323;Rhaena Targaryen;F;4537;4404;7322;Rhaegar Targaryen;L;182;151;0;Targaryen (Pretos);
+P;7574;Daemon Targaryen;M;2376;2456;7267;Naerys Targaryen;L;186;151;1;Targaryen (Pretos);Vermax
+P;7672;Aemon Targaryen;M;4536;4881;4330;Paira;L;187;151;0;Targaryen (Pretos);
+P;7782;Daena Targaryen;F;4975;5378;4114;Jobabelo;L;189;151;0;Targaryen (Verdes);Shrykos
+P;7856;Shaera Targaryen;F;6148;6304;9211;Aegon Targaryen;L;190;151;0;Targaryen (Pretos);
+P;7940;Visenya Targaryen;F;6149;5605;7941;Jaehaerys Targaryen;L;191;151;0;Targaryen (Pretos);
+P;7941;Jaehaerys Targaryen;M;6149;5605;7940;Visenya Targaryen;L;191;151;0;Targaryen (Pretos);
+P;8069;Baela Targaryen;F;4536;4881;4026;Aerion Targaryen;L;193;151;0;Targaryen (Pretos);
+P;8070;Daenerys Targaryen;F;4536;4881;4063;Xavilmoxa;L;193;151;0;Targaryen (Pretos);
+P;8071;Elaena Targaryen;F;4536;4881;8319;Jaehaerys Targaryen;L;193;151;0;Targaryen (Pretos);
+P;8319;Jaehaerys Targaryen;M;6604;6602;8071;Elaena Targaryen;L;196;151;0;Targaryen (Pretos);
+P;8320;Aerion Targaryen;M;6604;6602;6165;Visenya Targaryen;L;196;151;0;Targaryen (Pretos);
+P;8596;Elaena Targaryen;F;4024;3941;4581;Malmomo;L;200;151;1;Targaryen (Verdes);Vermithor
+P;8595;Saera Targaryen;F;4024;3941;10081;Rodcelim;L;200;151;0;Targaryen (Verdes);
+P;9099;Rhaegar Targaryen;M;6861;2264;4025;Helaena Targaryen;L;205;224;0;Targaryen (Pretos);Vermax
+P;9159;Maekar Targaryen;M;7323;7322;9207;Vaella Targaryen;L;206;151;0;Targaryen (Pretos);
+P;9208;Aegon Targaryen;M;6530;6529;4025;Helaena Targaryen;L;207;151;0;Targaryen (Pretos);
+P;9207;Vaella Targaryen;F;6530;6529;9159;Maekar Targaryen;L;207;151;0;Targaryen (Pretos);
+P;9211;Aegon Targaryen;M;7268;7266;7856;Shaera Targaryen;L;207;151;0;Targaryen (Pretos);
+P;9284;Baelon Targaryen;M;4434;4581;0;;L;208;151;0;Targaryen (Verdes);
+P;9580;Aemond Targaryen;M;7130;3919;0;;L;211;151;0;Targaryen (Pretos);
+P;9581;Daemon Targaryen;M;7130;3919;0;;L;211;151;0;Targaryen (Pretos);
+P;9891;Saera Targaryen;F;7856;2456;0;;L;215;151;0;Targaryen (Pretos);
+P;9892;Rhaena Targaryen;F;8070;4063;0;;L;215;151;0;Targaryen (Pretos);
+P;9938;Helaena Targaryen;F;7940;7941;0;;L;215;224;0;Targaryen (Pretos);
+P;9937;Rhaenys Targaryen;F;7940;7941;0;;L;215;151;0;Targaryen (Pretos);
+P;9936;Daenerys Targaryen;F;7940;7941;0;;L;215;151;0;Targaryen (Pretos);
+P;10237;Daeron Targaryen;M;6899;7154;0;;L;219;151;0;Targaryen (Pretos);
+P;10354;Aegon Targaryen;M;8595;10081;0;;L;221;151;0;Targaryen (Verdes);
+P;10353;Visenya Targaryen;F;8595;10081;0;;L;221;151;0;Targaryen (Verdes);
+P;4495;Baelon Targaryen;M;1988;2556;2554;Daenerys Targaryen;L;152;179;0;Sierraxeth;
+P;4532;Vaella Targaryen;F;2689;2688;1710;Beperel;L;152;189;0;Targaryen (Pretos);
+P;4967;Helaena Targaryen;F;2155;2167;5513;Daeron Targaryen;L;155;187;0;Targaryen (Pretos);
+P;4976;Valarr Targaryen;M;2376;2456;3400;Rhaenys Targaryen;L;156;178;1;Targaryen (Pretos);Balerion
+P;4974;Rhaegar Targaryen;M;2376;2456;5210;Saera Targaryen;L;156;180;1;Targaryen (Pretos);Dreamfyre
+P;4975;Lucerys Targaryen;M;2376;2456;1895;Fevida;L;156;179;0;Targaryen (Pretos);
+P;5173;Aegon Targaryen;M;3490;3541;4095;Maola;L;157;179;0;Sierraxeth;
+P;5174;Baelon Targaryen;M;3490;3541;1406;Elina;L;157;178;0;Sierraxeth;
+P;5210;Saera Targaryen;F;2554;3134;5780;Dorico;L;158;188;0;Targaryen (Pretos);
+P;5394;Aerion Targaryen;M;3542;2165;4967;Helaena Targaryen;L;159;178;0;Targaryen (Pretos);Dreamfyre
+P;5511;Aerion Targaryen;M;3257;2923;5604;Rhaenyra Targaryen;L;161;180;0;Targaryen (Pretos);
+P;5512;Valarr Targaryen;M;3257;2923;3400;Rhaenys Targaryen;L;161;179;0;Targaryen (Pretos);
+P;5513;Daeron Targaryen;M;3257;2923;5604;Rhaenyra Targaryen;L;161;201;0;Casa Targaryen;Balerion
+P;5602;Naerys Targaryen;F;3058;2694;3258;Rhaegar Targaryen;L;162;179;0;Targaryen (Pretos);
+P;5604;Rhaenyra Targaryen;F;3058;2694;7520;Benibais;L;162;220;1;Casa Targaryen;Balerion|Dreamfyre
+P;5816;Maekar Targaryen;M;3830;3941;8064;Frywynn;L;165;195;0;Casa Targaryen;Sunfyre|Balerion
+P;6028;Rhaenys Targaryen;F;2555;4145;5816;Maekar Targaryen;L;167;195;0;Casa Targaryen;Tessarion
+P;6123;Alysanne Targaryen;F;2154;2136;5235;Fevalo;L;168;190;0;Casa Targaryen;Tessarion
+P;6122;Aemon Targaryen;M;2154;2136;0;;L;168;180;0;Targaryen (Pretos);
+P;6417;Rhaenys Targaryen;F;3257;4519;0;;L;172;178;0;Targaryen (Pretos);
+P;6418;Helaena Targaryen;F;3257;4519;4927;Salimo;L;172;195;0;Casa Targaryen;Balerion
+P;6565;Palo Targaryen;M;4066;3942;0;;L;174;179;0;Sierraxeth;
+P;6644;Benimoim Targaryen;M;567;4655;0;;L;174;178;0;Sierraxeth;
+P;6720;Daeron Targaryen;M;5210;4974;0;;L;176;178;0;Targaryen (Pretos);
+P;6719;Rhaegar Targaryen;M;5210;4974;3400;Rhaenys Targaryen;L;176;195;1;Casa Targaryen;Tessarion|Balerion
+P;6840;Valarr Targaryen;M;4095;5173;0;;L;177;180;1;Targaryen (Dourados);Morghul
+P;6838;Joona Targaryen;F;4095;5173;0;;L;177;179;0;Sierraxeth;
+P;6841;Juavalisa Targaryen;F;4095;5173;0;;L;177;179;0;Sierraxeth;
+P;6839;Valarr Targaryen;M;4095;5173;0;;L;177;181;1;Targaryen (Dourados);Tessarion
+P;7120;Valarr Targaryen;M;4967;5513;5604;Rhaenyra Targaryen;L;181;218;0;Casa Targaryen;Balerion
+P;7149;Baela Targaryen;F;3542;2165;8492;Beniomo;L;181;210;0;Casa Targaryen;Balerion
+P;7163;Maegor Targaryen;M;5528;2136;0;;L;182;187;0;Targaryen (Pretos);
+P;7164;Daemon Targaryen;M;5528;2136;0;;L;182;189;0;Targaryen (Pretos);
+P;7225;Daena Targaryen;F;5604;4063;0;;L;182;195;0;Casa Targaryen;
+P;7226;Daena Targaryen;F;5604;4063;0;;L;182;184;0;Targaryen (Pretos);
+P;7285;Rhaegar Targaryen;M;4967;5513;0;;L;183;187;0;Targaryen (Pretos);
+P;7345;Viserys Targaryen;M;3830;5457;0;;L;184;188;1;Targaryen (Verdes);Meraxes
+P;7671;Febo Targaryen;M;2555;4145;0;;L;188;195;0;Elotoncia;
+P;7778;Aerys Targaryen;M;5604;4063;7777;Elaena Targaryen;L;190;210;0;Casa Targaryen;Meraxes
+P;7777;Elaena Targaryen;F;5604;4063;4550;Miixo;L;190;219;0;Casa Targaryen;Balerion
+P;7917;Aenys Targaryen;M;6418;4927;7918;Alysanne Targaryen;L;191;219;0;Casa Targaryen;Arrax
+P;7918;Alysanne Targaryen;F;6418;4927;8724;Clebio;L;191;151;1;Casa Targaryen;Meraxes|Balerion
+P;7928;Baela Targaryen;F;5604;4063;0;;L;192;195;0;Casa Targaryen;
+P;9105;Rhaegar Targaryen;M;7149;8492;0;;L;207;151;0;Casa Targaryen;Silverwing
+P;9104;Lucerys Targaryen;M;7149;8492;0;;L;207;151;0;Casa Targaryen;
+P;9375;Helaena Targaryen;F;7918;7917;0;;L;210;151;0;Casa Targaryen;
+P;9376;Baela Targaryen;F;7918;7917;0;;L;210;151;0;Casa Targaryen;
+P;4599;Rhaena Targaryen;F;2154;2136;4602;Jaehaerys Targaryen;L;152;216;0;Casa Targaryen;
+P;4602;Jaehaerys Targaryen;M;1273;1253;5243;Rhaena Targaryen;L;152;220;0;Casa Targaryen;
+P;4724;Maegor Targaryen;M;3213;3258;11492;Ysaperona;L;153;247;1;Casa Targaryen;Sunfyre
+P;4725;Aemon Targaryen;M;3213;3258;5932;Helaena Targaryen;L;153;220;0;Casa Targaryen;
+P;4804;Jaehaerys Targaryen;M;2554;3134;4855;Saera Targaryen;L;153;217;0;Casa Targaryen;Meleys
+P;4854;Aenys Targaryen;M;2155;2167;4600;Jorica;L;153;236;0;Casa Targaryen;
+P;4855;Saera Targaryen;F;2155;2167;10476;Aemond Targaryen;L;153;235;0;Casa Targaryen;
+P;4903;Visenya Targaryen;F;3289;1967;8113;Aenys Targaryen;L;154;217;0;Casa Targaryen;
+P;5133;Rhaegar Targaryen;M;2376;2456;5243;Rhaena Targaryen;L;155;216;0;Casa Targaryen;Sunfyre
+P;5228;Maperita Snow;F;2154;1254;3668;Lormara;B;156;216;0;Casa Targaryen;
+P;5243;Rhaena Targaryen;F;3400;3429;5827;Bexabelis;L;156;228;0;Casa Targaryen;
+P;5260;Rhaegar Targaryen;M;3494;491;4855;Saera Targaryen;L;157;229;0;Casa Targaryen;Quicksilver
+P;5261;Rhaegar Targaryen;M;3494;491;5521;Vaella Targaryen;L;157;219;0;Casa Targaryen;
+P;5262;Maekar Targaryen;M;3494;491;5357;Vaisa;L;157;220;0;Casa Targaryen;
+P;5275;Baelon Targaryen;M;3300;2165;9657;Rhaena Targaryen;L;157;232;0;Casa Targaryen;
+P;5276;Jaehaerys Targaryen;M;3300;2165;5438;Riela;L;157;222;0;Casa Targaryen;
+P;5402;Valarr Targaryen;M;3542;3541;6561;Xavira;L;158;216;0;Casa Targaryen;
+P;5403;Maegor Targaryen;M;3542;3541;8910;Beabelisa;L;158;218;0;Casa Targaryen;
+P;5519;Aemond Targaryen;M;3257;3399;5932;Helaena Targaryen;L;159;232;0;Casa Targaryen;Moondancer|Morghul
+P;5520;Elaena Targaryen;F;3257;3399;5519;Aemond Targaryen;L;159;220;0;Casa Targaryen;
+P;5521;Vaella Targaryen;F;3257;3399;7017;Migimarel;L;159;231;0;Casa Targaryen;
+P;5932;Helaena Targaryen;F;3955;3943;6285;Aemond Targaryen;L;163;239;0;Casa Targaryen;
+P;5933;Helaena Targaryen;F;3955;3943;5403;Maegor Targaryen;L;163;217;0;Casa Targaryen;
+P;6180;Visenya Targaryen;F;3494;3985;6285;Aemond Targaryen;L;167;223;0;Casa Targaryen;Morghul
+P;6283;Naerys Targaryen;F;4024;4026;6284;Maegor Targaryen;L;168;216;0;Casa Targaryen;Tyraxes
+P;6284;Maegor Targaryen;M;4024;4026;9066;Daenerys Targaryen;L;168;230;0;Casa Targaryen;Balerion
+P;6285;Aemond Targaryen;M;4024;4026;10937;Shaera Targaryen;L;168;242;1;Casa Targaryen;Quicksilver|Morghul
+P;6286;Daeron Targaryen;M;4024;4026;4953;Isala;L;168;232;0;Casa Targaryen;
+P;6496;Vaella Targaryen;F;4599;4602;6497;Maekar Targaryen;L;171;220;0;Casa Targaryen;
+P;6497;Maekar Targaryen;M;4599;4602;6496;Vaella Targaryen;L;171;220;0;Casa Targaryen;
+P;6586;Naerys Targaryen;F;4856;2694;3383;Migmarar;L;172;221;0;Casa Targaryen;
+P;6764;Elaena Targaryen;F;5140;3941;4643;Lorosolo;L;174;217;0;Casa Targaryen;
+P;6905;Daenerys Targaryen;F;4319;5260;6616;Cliaxo;L;175;220;0;Casa Targaryen;Vermax
+P;7152;Elaena Targaryen;F;5438;5276;5275;Baelon Targaryen;L;178;223;0;Casa Targaryen;Moondancer
+P;7342;Gael Targaryen;F;2377;2264;7400;Viserys Targaryen;L;180;217;1;Casa Targaryen;Sunfyre
+P;7516;Daena Targaryen;F;4174;4725;10639;Olachich;L;182;236;0;Casa Targaryen;Arrax
+P;7536;Viserys Targaryen;M;4025;3942;4951;Antaeena;L;182;219;0;Casa Targaryen;
+P;7535;Gael Targaryen;F;4025;3942;2688;Daemon Targaryen;L;182;217;0;Casa Targaryen;
+P;7537;Alysanne Targaryen;F;4025;3942;7536;Viserys Targaryen;L;182;219;0;Casa Targaryen;
+P;7548;Helaena Targaryen;F;5521;5261;9140;Aemon Targaryen;L;182;217;0;Casa Targaryen;
+P;7718;Aerea Targaryen;F;6180;6285;7017;Migimarel;L;185;232;0;Casa Targaryen;Sunfyre
+P;7834;Gael Targaryen;F;5243;5133;9140;Aemon Targaryen;L;187;219;0;Casa Targaryen;
+P;7833;Alysanne Targaryen;F;5243;5133;6386;Jobalmoel;L;187;234;0;Casa Targaryen;Sunfyre
+P;7832;Rhaenyra Targaryen;F;5243;5133;7903;Aemond Targaryen;L;187;220;0;Casa Targaryen;
+P;7903;Aemond Targaryen;M;5932;4725;9069;Helaena Targaryen;L;188;229;0;Casa Targaryen;Arrax
+P;7904;Bexasolo Snow;M;2771;5261;10161;Ysaena;B;188;242;0;Casa Targaryen;
+P;7969;Rhaenys Targaryen;F;6283;6284;8034;Jaehaerys Targaryen;L;189;219;0;Casa Targaryen;Vermax
+P;7970;Aenys Targaryen;M;6283;6284;8452;Antperina;L;189;216;0;Casa Targaryen;
+P;8034;Jaehaerys Targaryen;M;5933;5403;7969;Rhaenys Targaryen;L;190;219;0;Casa Targaryen;Quicksilver
+P;8113;Aenys Targaryen;M;6496;6497;4903;Visenya Targaryen;L;190;217;0;Casa Targaryen;
+P;8310;Aemon Targaryen;M;3957;5402;8908;Daena Targaryen;L;193;219;0;Casa Targaryen;
+P;8357;Lucerys Targaryen;M;6905;2247;6586;Naerys Targaryen;L;193;219;0;Casa Targaryen;
+P;8356;Antdriisa Snow;F;4767;2264;7767;Feragono;B;193;151;0;Casa Targaryen;Morghul
+P;8645;Maekar Targaryen;M;2911;2693;8160;Frenelmifu;L;196;236;0;Casa Targaryen;Sunfyre
+P;8707;Baela Targaryen;F;7154;7017;8645;Maekar Targaryen;L;197;235;0;Casa Targaryen;Balerion|Sunfyre
+P;8908;Daena Targaryen;F;7152;5275;5241;Gabo;L;199;229;0;Casa Targaryen;Sunfyre
+P;9067;Valarr Targaryen;M;7401;6385;9069;Helaena Targaryen;L;200;220;0;Casa Targaryen;Tyraxes
+P;9069;Helaena Targaryen;F;7401;6385;10396;Aerion Targaryen;L;200;236;0;Casa Targaryen;Sunfyre
+P;9066;Daenerys Targaryen;F;7401;6385;9151;Domomino;L;200;242;0;Casa Targaryen;Sunfyre
+P;9140;Aemon Targaryen;M;6905;7354;7633;Migfanisa;L;201;219;0;Casa Targaryen;Meleys
+P;9267;Aerion Targaryen;M;7537;7536;0;;L;202;219;0;Casa Targaryen;
+P;9268;Visenya Targaryen;F;7537;7536;0;;L;202;216;0;Casa Targaryen;
+P;9348;Rhaenys Targaryen;F;3300;5856;0;;L;203;215;0;Casa Targaryen;
+P;9525;Saera Targaryen;F;4953;6286;6285;Aemond Targaryen;L;204;233;0;Casa Targaryen;Arrax
+P;9657;Rhaena Targaryen;F;7832;7903;4724;Maegor Targaryen;L;206;242;0;Casa Targaryen;Balerion|Sunfyre
+P;9674;Shaera Targaryen;F;7547;7400;0;;L;206;223;0;Casa Targaryen;
+P;9858;Soina Snow;F;6568;8034;0;;B;208;216;0;Casa Targaryen;
+P;9903;Rhaenys Targaryen;F;7969;8034;0;;L;208;217;0;Casa Targaryen;
+P;10162;Elaena Targaryen;F;8208;2264;4724;Maegor Targaryen;L;212;234;0;Casa Targaryen;
+P;10163;Aerea Targaryen;F;8208;2264;0;;L;212;220;0;Casa Targaryen;
+P;10214;Visenya Targaryen;F;7342;7400;10392;Daeron Targaryen;L;212;234;0;Casa Targaryen;Balerion
+P;10252;Lucerys Targaryen;M;8452;7970;0;;L;213;220;0;Casa Targaryen;
+P;10392;Daeron Targaryen;M;8707;8645;9657;Rhaena Targaryen;L;214;235;0;Casa Targaryen;
+P;10391;Shaera Targaryen;F;8707;8645;10208;Rodrperar;L;214;151;0;Casa Targaryen;Arrax|Sunfyre
+P;10396;Aerion Targaryen;M;7834;3258;7516;Daena Targaryen;L;214;236;0;Casa Targaryen;
+P;10476;Aemond Targaryen;M;6586;8357;10161;Ysaena;L;215;235;0;Casa Targaryen;
+P;10477;Aerea Targaryen;F;6586;8357;0;;L;215;220;0;Casa Targaryen;
+P;10614;Rhaena Targaryen;F;7718;2456;0;;L;217;228;1;Casa Targaryen;
+P;10846;Palo Snow;M;7152;7861;10781;Palira;B;220;241;0;Casa Targaryen;
+P;10904;Lucerys Targaryen;M;9069;7903;10781;Palira;L;220;151;0;Casa Targaryen;Seasmoke
+P;10938;Daeron Targaryen;M;5521;7017;10937;Shaera Targaryen;L;221;241;0;Casa Targaryen;
+P;10937;Shaera Targaryen;F;5521;7017;10929;Solvala;L;221;242;0;Casa Targaryen;Morghul
+P;11093;Daena Targaryen;F;9066;6284;0;;L;223;235;0;Casa Targaryen;
+P;11307;Lucerys Targaryen;M;9525;6285;0;;L;224;232;0;Casa Targaryen;
+P;11306;Daemon Targaryen;M;9525;6285;0;;L;224;233;0;Casa Targaryen;
+P;11744;Rhaegar Targaryen;M;9657;5275;11745;Elaena Targaryen;L;228;151;0;Casa Targaryen;Sunfyre
+P;11745;Elaena Targaryen;F;9657;5275;11744;Rhaegar Targaryen;L;228;151;0;Casa Targaryen;
+P;11748;Daemon Targaryen;M;10162;4724;11640;Clvalina;L;228;151;1;Casa Targaryen;Quicksilver
+P;12006;Maegor Targaryen;M;10214;10392;12072;Shaera Targaryen;L;231;151;0;Casa Targaryen;
+P;12072;Shaera Targaryen;F;9066;10184;12006;Maegor Targaryen;L;232;151;0;Casa Targaryen;
+P;12073;Aenys Targaryen;M;9066;10184;0;;L;232;151;0;Casa Targaryen;
+P;12112;Aerea Targaryen;F;7833;6386;0;;L;232;242;0;Casa Targaryen;
+P;12214;Vaella Targaryen;F;9069;10396;0;;L;233;151;0;Casa Targaryen;
+P;12213;Rhaenys Targaryen;F;9069;10396;0;;L;233;151;0;Casa Targaryen;
+P;12274;Vaella Targaryen;F;9066;10184;0;;L;233;151;0;Casa Targaryen;
+P;12273;Saera Targaryen;F;9066;10184;0;;L;233;235;0;Casa Targaryen;
+P;12283;Isaricina Snow;F;10391;5241;0;;B;233;151;0;Casa Targaryen;
+P;12325;Elaena Targaryen;F;8707;8645;0;;L;233;151;0;Casa Targaryen;
+P;12324;Daena Targaryen;F;7516;10219;0;;L;233;151;0;Casa Targaryen;
+P;12439;Shaera Targaryen;F;10161;4854;0;;L;234;151;0;Casa Targaryen;
+P;12582;Maekar Targaryen;M;7401;7035;0;;L;235;151;0;Casa Targaryen;
+P;12578;Benuasolixo Snow;M;10391;8213;0;;B;235;151;0;Casa Targaryen;
+P;12583;Baelon Targaryen;M;7401;7035;0;;L;235;151;0;Casa Targaryen;
+P;12793;Paxal Snow;M;10660;6285;0;;B;238;151;0;Casa Targaryen;
+P;12910;Aerys Targaryen;M;10391;10208;0;;L;239;151;0;Casa Targaryen;
+P;12906;Clevidimo Snow;M;5344;10938;0;;B;239;242;0;Casa Targaryen;
+P;12918;Daenerys Targaryen;F;10660;10904;0;;L;239;151;0;Casa Targaryen;
+P;12919;Visenya Targaryen;F;10660;10904;0;;L;239;151;0;Casa Targaryen;
+P;12916;Visenya Targaryen;F;10660;10904;0;;L;239;151;0;Casa Targaryen;
+P;12932;Aerea Targaryen;F;10937;10938;0;;L;239;242;0;Casa Targaryen;
+P;12931;Rhaena Targaryen;F;10937;10938;0;;L;239;151;0;Casa Targaryen;
+P;13403;Baelon Targaryen;M;10781;10904;0;;L;245;151;0;Casa Targaryen;
+P;13582;Aemon Targaryen;M;11745;11744;0;;L;247;151;0;Casa Targaryen;
+P;4464;Visenya Targaryen;F;1531;1665;0;;L;150;-1;0;Casa Targaryen;
+P;4490;Naerys Targaryen;F;2631;2457;0;;L;150;-1;0;Casa Targaryen;
+P;4492;Lucerys Targaryen;M;1273;1253;0;;L;150;-1;0;Casa Targaryen;
+P;4491;Naerys Targaryen;F;1273;1253;0;;L;150;-1;0;Casa Targaryen;
+P;4564;Aenys Targaryen;M;2376;2456;0;;L;150;-1;0;Casa Targaryen;
+P;4715;Helaena Targaryen;F;2154;2136;0;;L;150;-1;0;Casa Targaryen;
+P;4723;Rhaenys Targaryen;F;2155;2167;0;;L;150;-1;0;Casa Targaryen;
+P;4770;Daenerys Targaryen;F;2554;3134;0;;L;150;-1;0;Casa Targaryen;
